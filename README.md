@@ -88,7 +88,7 @@ I build AI-integrated web products for remote-first companies — solo, async, a
 
 ## 💼 Open To
 - 💡 **Full-Stack** roles
-- 🤖 **AI Engineering** Mid-to-Senior Software Engineering** roles (AI-enabled systems & architecture)
+- 🤖 **AI Engineering** Mid-to-Senior Software Engineering roles (AI-enabled systems & architecture)
 - 🤝 **Open source collaboration** on impactful products
 
 ---
